@@ -1,0 +1,46 @@
+Convert a drawing; OUT's extension picks the format (dxf, dwg, dwt, svg, png, pdf)
+
+Image output (png 2400x1600, svg, pdf) shows model space, fitted to the drawing extents unless
+--window or --view says otherwise.
+
+Usage: cadcraft-cli convert [OPTIONS] <IN> <OUT>
+
+Arguments:
+  <IN>
+          The drawing to read (dxf, dwg, svg, svgz), or a PDF whose first page opens as editable vector content
+
+  <OUT>
+          The file to write; its extension picks the format (dxf, dwg, dwt, svg, png, pdf)
+
+Options:
+      --window <x0,y0,x1,y1>
+          Show this rectangle (drawing units, x0<x1, y0<y1), centred and scaled to fit the image without distortion. A negative x0 needs the `=` form: --window=-10,0,10,5
+
+      --view <extents|current>
+          What part of model space the image shows (case-insensitive)
+
+          Possible values:
+          - extents: Always fit the drawing extents
+          - current: The current view, as last set by zoom, pan or view.set (a freshly opened drawing's view is its extents plus a 10% margin)
+
+      --in-place
+          Allow an output that is an input file, replacing the original
+
+  -h, --help
+          Print help (see a summary with '-h')
+
+Settings:
+      --config-dir <DIR>
+          The settings folder; plotter configurations are in its `plotters` folder (default: the platform's settings folder). An empty value means no settings folder
+          
+          [env: CADCRAFT_CONFIG_DIR=]
+
+      --fontalt <FONT>
+          The font that replaces a missing one (FONTALT)
+          
+          [env: CADCRAFT_FONTALT=]
+
+      --fontfallback <FONTS>
+          The fonts tried, in order, for characters a font lacks, comma-separated (FONTFALLBACK)
+          
+          [env: CADCRAFT_FONTFALLBACK=]

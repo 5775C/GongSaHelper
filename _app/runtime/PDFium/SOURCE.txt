@@ -1,0 +1,5 @@
+PDFium native runtime from trusted PyPI pypdfium2 5.15.2 wheel.
+https://pypi.org/project/pypdfium2/5.15.2/#files
+Original publisher notices and native build notices are in licenses/.
+Wrapper Python code is not distributed or required: ArtCraft uses the PDFium public C API.
+See runtime.json for precise file versions, SHA-256 and flags.

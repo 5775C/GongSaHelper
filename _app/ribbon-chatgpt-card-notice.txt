@@ -1,0 +1,5 @@
+ChatGPT mark © OpenAI. Official design asset for the chat service entry, not this program's brand or an endorsement.
+Source: https://github.com/openai/sign-in-with-chatgpt-devkit/blob/main/assets/brand/chatgpt-card-24.svg
+Git blob: 61ccc599d3fd35fb435b5138d1789c6a1d71321d
+Use: https://openai.com/brand/
+Rasterized without changes to shape/color; included locally so the ribbon makes no download requests.

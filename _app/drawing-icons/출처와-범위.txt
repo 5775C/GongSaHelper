@@ -1,0 +1,4 @@
+﻿공사자료 AI 검토 도우미 탐색용 아이콘: 자체 제작한 그림이며 도면 기호나 KS 표준 원문 도형을 베낀 것이 아닙니다.
+참고 기준: KS C 0301(옥내 배선용 그림 기호, 2025 확인), KS C IEC 60617(다이어그램용 기호). 적용 범위와 판본은 e나라표준인증에서 확인하세요.
+아이콘은 분류를 표시합니다. 해당 도면에서 실제 사용한 기호·규격은 그 도면의 범례와 승인된 도서로 확인하세요.
+https://standard.go.kr/KSCI/standardIntro/getStandardSearchView.do?ksNo=KSC0301&menuId=919&tmprKsNo=KSC0301&topMenuId=502&upperMenuId=503

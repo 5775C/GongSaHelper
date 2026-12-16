@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "product": "CADCraft",
+  "version": "0.21.0",
+  "commit": "8c0f7658a3cadea9c9b303bd1cc80b5108328bc6",
+  "verified_date": "2026-12-11",
+  "license_choice": "MIT",
+  "source_repository": "https://github.com/storytold/cadcraft/tree/v0.21.0",
+  "cli_executable_sha256": "ef6b97739857a130495e5b443ef76fb3497b2cfc43f056922207252c17c49fac",
+  "cli_authenticode_status": "Valid",
+  "capture_encoding": "utf-8",
+  "prompt": "prompt.ko.txt",
+  "guide": "guide.ko.md",
+  "files": [
+    {
+      "path": "cli-help/cli-help-provenance.json",
+      "bytes": 3818,
+      "sha256": "a47ff6fead8b72088db0a856b3aa2d17b3d8c96d7a4fbd92915ad1f8bff43676",
+      "origin": "official-binary-local-capture",
+      "command": "capture provenance"
+    },
+    {
+      "path": "cli-help/commands-getvar-compact.txt",
+      "bytes": 133,
+      "sha256": "c07bda42d782da4dce52235d3eeab7d92e0f5565d8dcce346c9f10134b96620a",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli commands getvar --compact"
+    },
+    {
+      "path": "cli-help/commands-layout-set-compact.txt",
+      "bytes": 163,
+      "sha256": "118865ae8e0585d4acd87ea9a2d648eef0911660f310676b1bb12036e0fe0e24",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli commands layout.set --compact"
+    },
+    {
+      "path": "cli-help/commands-saveas-compact.txt",
+      "bytes": 1216,
+      "sha256": "c90d2f9ba0bf079415ae9f418349b2716245963b325080553e11ccdf8acda98d",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli commands saveas --compact"
+    },
+    {
+      "path": "cli-help/commands-select-compact.txt",
+      "bytes": 2160,
+      "sha256": "3d98fcba159f28d46871e43cfaac89c001ee56d3804bebb35da6caf0685f59a9",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli commands select --compact"
+    },
+    {
+      "path": "cli-help/commands-setvar-compact.txt",
+      "bytes": 176,
+      "sha256": "b16ed86b7fda6e5857248ce37c6e9f6c1b413410ba4650e32cad9df54e014e9f",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli commands setvar --compact"
+    },
+    {
+      "path": "cli-help/commands-texts-compact.txt",
+      "bytes": 495,
+      "sha256": "f6de6645a8c02189f2eef70311a55f3e74e1a796dd6c2f93a6a2bee112bdada4",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli commands texts --compact"
+    },
+    {
+      "path": "cli-help/commands-zoom-compact.txt",
+      "bytes": 2134,
+      "sha256": "03d319f53152d8e5d44462cbfa69713a756f85caf0f67e6365df67415ce26172",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli commands zoom --compact"
+    },
+    {
+      "path": "cli-help/help-commands.txt",
+      "bytes": 279,
+      "sha256": "219982373742d3a0bfd139960a31694fd7fbb0dd326d4a5f4aba259a29619358",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli help commands"
+    },
+    {
+      "path": "cli-help/help-convert.txt",
+      "bytes": 1737,
+      "sha256": "4f99fdfe6db8350a329556a57ae04865119757121ecc80ff2d5abec37b376b61",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli help convert"
+    },
+    {
+      "path": "cli-help/help-info.txt",
+      "bytes": 299,
+      "sha256": "7b3a4991334ffb7b7a4356ac351d8ab48d79577643bfd708b503562a9ef1707a",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli help info"
+    },
+    {
+      "path": "cli-help/help-mcp.txt",
+      "bytes": 1330,
+      "sha256": "7506f916537c29d2454cc24e92f02d2a7699f83f50906a3c878212b39151320e",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli help mcp"
+    },
+    {
+      "path": "cli-help/help-run.txt",
+      "bytes": 3145,
+      "sha256": "86dc4ff92fd83fcdc601447137e98149ba41a0eaaa0e46ad29644a4b7c562923",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli help run"
+    },
+    {
+      "path": "cli-help/help.txt",
+      "bytes": 918,
+      "sha256": "20c2eff4d67a7da67c77963b604cbb908b44b53a1e57d779163afd05c533a8af",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli --help"
+    },
+    {
+      "path": "cli-help/version.txt",
+      "bytes": 63,
+      "sha256": "7c43ff3b2883ad2fd26af9d515c0b84867d8a395bd610f1f96d76df145cddf69",
+      "origin": "official-binary-local-capture",
+      "command": "cadcraft-cli --version"
+    },
+    {
+      "path": "guide.ko.md",
+      "bytes": 6985,
+      "sha256": "072de4f3bcff351f35eee7bb8d2b6e3c8fbb8d2f248bfaf7ff4bee4c632f946d",
+      "origin": "derived-korean-guide"
+    },
+    {
+      "path": "official/LICENSE-MIT",
+      "bytes": 1100,
+      "sha256": "54b0fc87ed7b61b59c20340070dd2b8c7f9d0b53795347819c3bd7c67ea2508a",
+      "origin": "official-tagged-source",
+      "source_url": "https://raw.githubusercontent.com/storytold/cadcraft/v0.21.0/LICENSE-MIT"
+    },
+    {
+      "path": "official/NOTICE",
+      "bytes": 19109,
+      "sha256": "67ab511e161e7eb2a4f71ab3c1e755ac92a4a595fb45292fa8795e70a4d2347c",
+      "origin": "official-tagged-source",
+      "source_url": "https://raw.githubusercontent.com/storytold/cadcraft/v0.21.0/NOTICE"
+    },
+    {
+      "path": "official/cli.md",
+      "bytes": 5082,
+      "sha256": "b45a5312b94d469b42821bd856964ddd71ec3bfcf5893bb487438917c9f52ed5",
+      "origin": "official-tagged-source",
+      "source_url": "https://raw.githubusercontent.com/storytold/cadcraft/v0.21.0/docs/cli.md"
+    },
+    {
+      "path": "official/control-protocol.md",
+      "bytes": 17949,
+      "sha256": "e2e0f7c8ff88b52faeffea87d561ce247ebdb362af0e6667cf5dac28ab728842",
+      "origin": "official-tagged-source",
+      "source_url": "https://raw.githubusercontent.com/storytold/cadcraft/v0.21.0/docs/control-protocol.md"
+    },
+    {
+      "path": "official/customization.md",
+      "bytes": 3898,
+      "sha256": "e7e42f87c8c3313b1f29fb46ff1e097cec697b17c2f7bebfe87c7dd93450f43d",
+      "origin": "official-tagged-source",
+      "source_url": "https://raw.githubusercontent.com/storytold/cadcraft/v0.21.0/docs/customization.md"
+    },
+    {
+      "path": "official/mcp.md",
+      "bytes": 13874,
+      "sha256": "40cc9bc40fd428efe2376208fefe0cf69eea1e6c66e6e27af8d4cb4c292ef1f6",
+      "origin": "official-tagged-source",
+      "source_url": "https://raw.githubusercontent.com/storytold/cadcraft/v0.21.0/docs/mcp.md"
+    },
+    {
+      "path": "prompt.ko.txt",
+      "bytes": 3984,
+      "sha256": "ef4ebefd5de89fdc64d4eda40c94b9ab173ebb3e85d309b0a29ddfcf6a3f89d2",
+      "origin": "derived-korean-guide"
+    }
+  ]
+}

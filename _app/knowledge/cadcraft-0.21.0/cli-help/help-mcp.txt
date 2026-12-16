@@ -1,0 +1,16 @@
+Run the MCP server on stdio: a headless drawing session, or a bridge to the running app
+
+Usage: cadcraft-cli mcp [OPTIONS]
+
+Options:
+      --connect <HOST:PORT>          Bridge to the app's control channel (its --control port, e.g. 127.0.0.1:7979)
+      --lazy                         Reach the app at the first call instead of at startup, so the server can start before the app is open
+      --launch                       Like --lazy, and a call that finds nothing at HOST:PORT opens the app with that control port first (macOS)
+      --automation-read-root <DIR>   The only folder the agent's commands may read from; reads are also allowed under the write root (headless only)
+      --automation-write-root <DIR>  The only folder the agent's commands may write to, never the folder itself (headless only)
+  -h, --help                         Print help
+
+Settings:
+      --config-dir <DIR>      The settings folder; plotter configurations are in its `plotters` folder (default: the platform's settings folder). An empty value means no settings folder [env: CADCRAFT_CONFIG_DIR=]
+      --fontalt <FONT>        The font that replaces a missing one (FONTALT) [env: CADCRAFT_FONTALT=]
+      --fontfallback <FONTS>  The fonts tried, in order, for characters a font lacks, comma-separated (FONTFALLBACK) [env: CADCRAFT_FONTFALLBACK=]

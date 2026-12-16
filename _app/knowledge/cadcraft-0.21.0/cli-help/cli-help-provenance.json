@@ -1,0 +1,96 @@
+{
+    "kind":  "official-cli-local-help-catalog",
+    "source":  "existing-official-v0.21.0-portable",
+    "capture_encoding":  "utf-8",
+    "capture_date":  "2026-12-11",
+    "cli_sha256":  "ef6b97739857a130495e5b443ef76fb3497b2cfc43f056922207252c17c49fac",
+    "signature_status":  "Valid",
+    "drawing_files_opened":  0,
+    "model_calls":  0,
+    "results":  [
+                    {
+                        "exit_code":  0,
+                        "command":  "--version",
+                        "file":  "version.txt",
+                        "chars":  63
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "--help",
+                        "file":  "help.txt",
+                        "chars":  918
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "help run",
+                        "file":  "help-run.txt",
+                        "chars":  3143
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "help info",
+                        "file":  "help-info.txt",
+                        "chars":  299
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "help convert",
+                        "file":  "help-convert.txt",
+                        "chars":  1737
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "help commands",
+                        "file":  "help-commands.txt",
+                        "chars":  279
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "help mcp",
+                        "file":  "help-mcp.txt",
+                        "chars":  1330
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "commands texts --compact",
+                        "file":  "commands-texts-compact.txt",
+                        "chars":  493
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "commands select --compact",
+                        "file":  "commands-select-compact.txt",
+                        "chars":  2152
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "commands zoom --compact",
+                        "file":  "commands-zoom-compact.txt",
+                        "chars":  2134
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "commands saveas --compact",
+                        "file":  "commands-saveas-compact.txt",
+                        "chars":  1210
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "commands getvar --compact",
+                        "file":  "commands-getvar-compact.txt",
+                        "chars":  133
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "commands setvar --compact",
+                        "file":  "commands-setvar-compact.txt",
+                        "chars":  176
+                    },
+                    {
+                        "exit_code":  0,
+                        "command":  "commands layout.set --compact",
+                        "file":  "commands-layout-set-compact.txt",
+                        "chars":  163
+                    }
+                ]
+}

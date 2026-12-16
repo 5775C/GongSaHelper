@@ -1,0 +1,10 @@
+Print a drawing's summary as JSON
+
+Usage: cadcraft-cli info [OPTIONS] <FILE>
+
+Arguments:
+  <FILE>  The drawing to read (dxf, dwg, svg, svgz), or a PDF whose first page opens as editable vector content
+
+Options:
+      --compact  One line of JSON instead of pretty-printed
+  -h, --help     Print help

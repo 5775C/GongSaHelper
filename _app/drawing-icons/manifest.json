@@ -1,0 +1,78 @@
+{
+  "schema": "artcraft-icon-pack-1",
+  "icons": [
+    {
+      "key": "cctv",
+      "aliases": [
+        "CCTV",
+        "IP\\s*(?:CAM|카메라)",
+        "IP\\s*CAMERA",
+        "폐쇄회로\\s*(?:카메라|텔레비전)",
+        "영상정보처리기기",
+        "CAM[-_ ]?\\d{1,4}"
+      ]
+    },
+    {
+      "key": "network",
+      "aliases": [
+        "RJ[ -]?45",
+        "정보통신\\s*(?:아웃렛|아웃렛트|콘센트)",
+        "데이터\\s*(?:아웃렛|콘센트)",
+        "DATA\\s*(?:OUTLET|JACK)"
+      ]
+    },
+    {
+      "key": "cabinet",
+      "aliases": [
+        "(?:MDF|IDF|FDF|TPS)(?:[-_ ]?\\d{1,3})?",
+        "중간\\s*배선반",
+        "주단자함",
+        "국선\\s*단자함",
+        "통신\\s*단자함",
+        "통신\\s*(?:랙|RACK)"
+      ]
+    },
+    {
+      "key": "speaker",
+      "aliases": [
+        "스피커",
+        "SPEAKER",
+        "(?:천장|벽부|방송)(?:형)?\\s*스피커"
+      ]
+    },
+    {
+      "key": "wireless",
+      "aliases": [
+        "WI[- ]?FI",
+        "무선\\s*AP",
+        "WIRELESS\\s*(?:AP|ACCESS\\s*POINT)",
+        "무선\\s*접속\\s*장치",
+        "AP[-_ ]?\\d{1,3}"
+      ]
+    },
+    {
+      "key": "conduit",
+      "aliases": [
+        "전선관",
+        "통신\\s*배관",
+        "배관\\s*(?:CD|PF)",
+        "(?:CD|PF)[ -]?\\d{2,3}C?"
+      ]
+    },
+    {
+      "key": "tray",
+      "aliases": [
+        "(?:통신\\s*)?케이블\\s*트레이",
+        "CABLE\\s*TRAY"
+      ]
+    },
+    {
+      "key": "call",
+      "aliases": [
+        "비상\\s*벨",
+        "비상\\s*호출(?:기|버튼)",
+        "EMERGENCY\\s*CALL"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "_app/runtime/CADCraft-cli/cadcraft-cli.exe": {
+    "bytes": 77749616,
+    "sha256": "ef6b97739857a130495e5b443ef76fb3497b2cfc43f056922207252c17c49fac",
+    "source": "cadcraft-0.21.0-windows-x64-portable.zip"
+  },
+  "_app/runtime/cadcraft-viewer.exe": {
+    "bytes": 68548096,
+    "sha256": "477c2e4a6a36288a320e6043b12125a4a26f64b9ba4401685533c1f2940e583a",
+    "source": "CADCraft v0.21.0 (8c0f7658a3cadea9c9b303bd1cc80b5108328bc6), Windows x64 TextAA Control 1.4 read-only fork (hatch, ribbon, help, region menu); licenses/CADCraft-Viewer/",
+    "source_patch_sha256": "c74382d3d1c40cafac83e4d561b5c308c3d39f830435c4d169618f252d0f91a5"
+  },
+  "_app/runtime/PDFium/pdfium.dll": {
+    "bytes": 7835648,
+    "sha256": "42d87f68957d745ce9377dfb1d8d63691e19082a7ec29ff421d22779d3142b29",
+    "source": "pypdfium2-5.15.2-py3-none-win_amd64.whl; PDFium 159.0.8149.0; _app/runtime/PDFium/SOURCE.txt"
+  }
+}

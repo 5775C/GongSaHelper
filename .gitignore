@@ -1,0 +1,30 @@
+# Local project data and diagnostic output
+/자료함/*
+!/자료함/안내.txt
+/로그/
+/logs/
+**/AI-Capture/
+**/__pycache__/
+*.pyc
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.dwg
+*.dxf
+*.xlsx
+.env
+.env.*
+/설정/*.ini
+!/설정/CadAsk.예시.ini
+
+# Runtime files are distributed separately
+*.exe
+*.dll
+*.pyd
+*.onnx
+*.whl
+*.zip
+*.tar.gz
+/_app/runtime/semantic-pack/

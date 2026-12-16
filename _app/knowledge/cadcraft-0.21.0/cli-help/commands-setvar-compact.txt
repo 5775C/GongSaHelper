@@ -1,0 +1,1 @@
+[{"aliases":["set"],"enabled":true,"id":"setvar","interactive":true,"label":"Set Variable","menu":["Tools","Inquiry","Set Variable"],"params":"{name, value}","shortcut":null}]

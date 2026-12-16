@@ -1,0 +1,1 @@
+[{"aliases":[],"enabled":true,"id":"getvar","interactive":false,"label":"Get Variable","menu":[],"params":"{name}","shortcut":null}]

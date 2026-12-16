@@ -1,0 +1,12 @@
+﻿공사자료 AI 검토 도우미 SQLite 저장소
+
+database/index.sqlite3: 이 PC의 홈 목록, 최근 공사와 개인 설정 일부. 프로젝트 폴더 공유에는 필요 없습니다.
+각 공사 폴더/프로젝트.sqlite3: 공사 자료 목록, 태그, 대화·검토 데이터와 SQLite 검색 색인. 원본 DWG/PDF와 도면 작업본은 파일로 남습니다.
+공사 폴더를 옮기거나 공유할 때는 작업이 끝난 뒤 앱과 CADCraft를 닫고, 프로젝트.json, 프로젝트.sqlite3, 원본과 작업본이 포함된 공사 폴더 전체를 복사하세요. 작업 중인 DB만 떼서 복사하거나 SMB에서 직접 실행하지 마세요. 받은 폴더를 로컬 자료함/프로젝트 아래에 두고 홈에서 '프로젝트 폴더 새로고침'을 누르세요. 옛 JSON은 이전용으로 남아 있습니다.
+로컬 유사어 검색: 자료·도면 → 참고자료에서 사용합니다. 등록 원본과 추출 자료 범위의 문자·유사어 검색이며, AI 판단이나 전수 확인이 아닙니다. 예전 도면 추출물은 필요할 때 새 빌드에서 다시 추출해야 색인에 들어옵니다.
+
+SQLite 3.55.0 Windows x64, SQLite 공개 배포본에서 sqlite3.exe만 포함했습니다.
+원본: https://sqlite.org/2026/sqlite-tools-win-x64-3550000.zip
+공개 배포 SHA3-256: 44f171f4e6a60b71f07863c30047862cf0a0d0dc980e9db2c11bb14ed447d890
+sqlite3.exe SHA-256: 12fcfacba589ec810d824688074c7b5065e0f117378fc5a50a3816a9dc158b18
+권리 공지: https://www.sqlite.org/copyright.html (SQLite 소스는 Public Domain으로 공개됨)

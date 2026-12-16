@@ -1,0 +1,13 @@
+SumatraPDF 3.6.1 Windows x64 Portable (official, unmodified, separate executable).
+Licenses and attribution: COPYING, COPYING.BSD, MuPDF-COPYING, AUTHORS in this folder.
+Corresponding source includes the build dependencies in the release source archive.
+
+Release asset at the same download location: SumatraPDF-3.6.1rel-source.tar.gz
+The source is available without an additional charge; downloading the runtime ZIP does not require downloading the source.
+Source SHA-256: 1dd2d727f7591d6eb34a2d99787fbcc9125062583128b1340b300fbea5b3cb24
+Official upstream exact source: https://codeload.github.com/sumatrapdfreader/sumatrapdf/tar.gz/refs/tags/3.6.1rel
+Publisher release: https://github.com/sumatrapdfreader/sumatrapdf/releases/tag/3.6.1rel
+
+Original binary package: https://www.sumatrapdfreader.org/dl/rel/3.6.1/SumatraPDF-3.6.1-64.zip
+Package SHA-256: 98b33a518d42986856d225064b0cd2d3643ecf78cbf84ab873d26cc51877a544
+Executable SHA-256: 719f689b34f47be8ca105ce8484948474dafde0e106bab599e4a89326070c3d0

@@ -1,0 +1,1 @@
+CADCraft portable mode: settings and logs are stored in CADCraftData beside the executable.

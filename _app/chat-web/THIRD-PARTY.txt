@@ -1,0 +1,4 @@
+Bundled for local display only; no CDN or external chat web service.
+markdown-it 14.2.0, https://github.com/markdown-it/markdown-it (see license file)
+github-markdown-css 5.9.0, https://github.com/sindresorhus/github-markdown-css (see license file)
+Microsoft.Web.WebView2 1.0.4370.26, https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4370.26 (SDK components in ../webview-sdk; Edge runtime not bundled)

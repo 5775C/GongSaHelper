@@ -1,0 +1,11 @@
+공사자료 AI 검토 도우미 1.22 공개 후보
+
+1. 로컬 폴더에 전체 파일을 풉니다.
+2. 실행.cmd를 엽니다. SQLite, PDFium, SumatraPDF 포터블, 공식 CADCraft GUI·CLI는 포함되어 있습니다.
+3. 구성요소 화면에서 필요한 항목의 자세히 보기를 눌러 라이선스·공식 배포처를 확인하세요. 동의한 항목에 체크하고 [선택 항목 일괄 받기]를 누르면 해시 검증 뒤 런타임에 풉니다.
+4. 동봉 뷰어 대신 이미 설치한 CAD 또는 PDF 프로그램을 설정에서 선택할 수도 있습니다. 이후에도 설정 → 파일·도구 → 구성요소 설치에서 열 수 있어요. 의미 검색 팩은 선택 사항입니다.
+
+SQLite가 빠졌을 때만: https://www.sqlite.org/download.html 의 Precompiled Binaries for Windows에서 sqlite-tools-win-x64-XXXXX.zip을 받으세요. 압축 안의 sqlite3.exe만 꺼내 앱의 database 폴더에 넣으세요.
+
+실행.cmd로 시작하면 이 앱이 여는 PowerShell 프로세스에서만 스크립트 실행을 허용합니다. Windows나 사용자 계정의 실행 정책은 바꾸지 않습니다. 기관 정책으로 여전히 차단되면 콘솔의 오류를 확인하고 담당자에게 문의하세요.
+의미팩은 일반 설치형 Python이 아니라 공식 Windows x64 임베디드 Python 3.14 ZIP 전체가 필요합니다.

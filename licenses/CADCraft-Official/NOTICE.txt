@@ -1,0 +1,12 @@
+CADCraft 0.21.0 Windows x64 Portable: the original official build, unmodified.
+Complete official packaged notices are in _app/runtime/CADCraft (NOTICE, ATTRIBUTION.md, MIT/Apache, OFL).
+Official ZIP SHA-256: 643844ba39f53e830cc950a31be0219b1768fd9ef250964ce0d417115be79ef2
+Upstream release: https://github.com/storytold/cadcraft/releases/tag/v0.21.0
+Exact upstream binary source: https://github.com/storytold/cadcraft/tree/8c0f7658a3cadea9c9b303bd1cc80b5108328bc6
+Original CADCraft branding only identifies that original dependency; it is not this application's brand.
+Official brand terms: https://raw.githubusercontent.com/storytold/cadcraft/v0.21.0/docs/brand/LICENSE-brand.txt
+
+acadrust 0.6.6 (MPL-2.0; unmodified): obtain the exact source without charge as acadrust-0.6.6.crate
+from the same release assets, or from https://static.crates.io/crates/acadrust/acadrust-0.6.6.crate
+Source SHA-256: 8923c99ea1f151cb7fc17ce2fc14f8b1e330fa22611e535602d985c0cc3c89a2
+Upstream source commit: https://github.com/hakanaktt/acadrust/tree/5d5c482b3fcb3dc77e8281474461760f32959436

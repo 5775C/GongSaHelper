@@ -1,0 +1,10 @@
+Print the command catalog as JSON
+
+Usage: cadcraft-cli commands [OPTIONS] [FILTER]
+
+Arguments:
+  [FILTER]  Only the commands whose id or label contains this text (case-insensitive)
+
+Options:
+      --compact  One line of JSON instead of pretty-printed
+  -h, --help     Print help
